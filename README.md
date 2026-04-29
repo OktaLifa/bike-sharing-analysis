@@ -54,7 +54,7 @@ streamlit run dashboard/dashboard.py
 ## Kontak
 - **Nama**: Okta Nuzulifa
 - **Email**: cdcc179d6x0991@student.devacademy.id
-- **ID Dicoding**: CDCC179D6X0991
+- **ID Dicoding**: okta_nuzulifa_KQlC
 
 ### **Catatan Akhir**:
 * Pastikan file `requirements.txt` diletakkan sejajar dengan folder `dashboard` agar perintah `pip install` berjalan lancar.
